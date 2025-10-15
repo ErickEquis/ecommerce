@@ -1,0 +1,18 @@
+<section class="specs" id="specs">
+  <div class="container">
+    <div class="section-header">
+      <span class="section-subtitle">ESPECIFICACIONES</span>
+      <h2>Tecnología de vanguardia</h2>
+    </div>
+    
+    <div class="specs-grid">
+      @for (spec of specs; track spec.label) {
+        <div class="spec-item">
+          <span class="spec-label">{{ spec.label }}</span>
+          <span class="spec-value">{{ spec.value }}</span>
+        </div>
+      }
+    </div>
+  </div>
+</section>
+

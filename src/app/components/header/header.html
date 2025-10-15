@@ -1,0 +1,32 @@
+<header class="header">
+  <div class="container">
+    <div class="header-content">
+      <div class="logo">
+        <a href="#home" (click)="scrollToSection($event, 'home')">
+          <span class="logo-text">SOUND<span class="accent">PRO</span></span>
+        </a>
+      </div>
+      
+      <nav class="nav-menu" [class.active]="isMenuOpen()">
+        <a href="#features" (click)="scrollToSection($event, 'features')">Características</a>
+        <a href="#specs" (click)="scrollToSection($event, 'specs')">Especificaciones</a>
+        <a href="#reviews" (click)="scrollToSection($event, 'reviews')">Reseñas</a>
+      </nav>
+      
+      <div class="header-actions">
+        <button class="cart-btn">
+          🛒
+          @if (cartCount() > 0) {
+            <span class="cart-badge">{{ cartCount() }}</span>
+          }
+        </button>
+        <button class="mobile-menu-btn" (click)="toggleMenu()" [class.active]="isMenuOpen()">
+          <span></span>
+          <span></span>
+          <span></span>
+        </button>
+      </div>
+    </div>
+  </div>
+</header>
+

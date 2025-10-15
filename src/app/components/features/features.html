@@ -1,0 +1,19 @@
+<section class="features" id="features">
+  <div class="container">
+    <div class="section-header">
+      <span class="section-subtitle">CARACTERÍSTICAS</span>
+      <h2>Diseñados para la perfección</h2>
+    </div>
+    
+    <div class="features-grid">
+      @for (feature of features; track feature.title) {
+        <div class="feature-card card">
+          <div class="feature-icon">{{ feature.icon }}</div>
+          <h3>{{ feature.title }}</h3>
+          <p>{{ feature.desc }}</p>
+        </div>
+      }
+    </div>
+  </div>
+</section>
+

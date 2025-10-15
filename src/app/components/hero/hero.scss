@@ -1,0 +1,237 @@
+.hero {
+  padding: var(--spacing-2xl) 0;
+  background-color: var(--bg-secondary);
+
+  .hero-content {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 4rem;
+    align-items: center;
+  }
+
+  .hero-image {
+    position: relative;
+
+    .badge-new {
+      position: absolute;
+      top: 2rem;
+      left: 2rem;
+      z-index: 2;
+    }
+
+    .product-image {
+      background: white;
+      border-radius: var(--radius-xl);
+      padding: 3rem;
+      box-shadow: var(--shadow-lg);
+
+      .image-placeholder {
+        aspect-ratio: 1;
+        display: flex;
+        align-items: center;
+        justify-content: center;
+
+        .headphone-visual {
+          width: 280px;
+          height: 280px;
+          position: relative;
+
+          .headphone-band {
+            width: 160px;
+            height: 80px;
+            border: 20px solid var(--text-primary);
+            border-bottom: none;
+            border-radius: 160px 160px 0 0;
+            position: absolute;
+            top: 0;
+            left: 50%;
+            transform: translateX(-50%);
+          }
+
+          .headphone-ear {
+            width: 80px;
+            height: 100px;
+            background-color: var(--text-primary);
+            border-radius: 50%;
+            position: absolute;
+            top: 60px;
+
+            &::before {
+              content: '';
+              position: absolute;
+              width: 60px;
+              height: 80px;
+              background-color: var(--accent-color);
+              border-radius: 50%;
+              top: 50%;
+              left: 50%;
+              transform: translate(-50%, -50%);
+            }
+
+            &.left {
+              left: 0;
+            }
+
+            &.right {
+              right: 0;
+            }
+          }
+        }
+      }
+    }
+  }
+
+  .hero-info {
+    .rating {
+      display: flex;
+      align-items: center;
+      gap: 0.5rem;
+      margin-bottom: var(--spacing-md);
+
+      .star {
+        color: #FFC107;
+        font-size: 1.25rem;
+      }
+
+      .rating-text {
+        font-size: 0.9rem;
+        color: var(--text-secondary);
+        font-weight: 600;
+      }
+    }
+
+    h1 {
+      margin-bottom: var(--spacing-md);
+    }
+
+    .hero-description {
+      font-size: 1.125rem;
+      line-height: 1.8;
+      margin-bottom: var(--spacing-xl);
+    }
+
+    .price-section {
+      margin-bottom: var(--spacing-xl);
+
+      .price {
+        margin-bottom: var(--spacing-sm);
+      }
+
+      .stock-info {
+        display: flex;
+        align-items: center;
+        gap: 0.5rem;
+        font-weight: 600;
+        color: var(--text-secondary);
+        margin: 0;
+
+        .stock-badge {
+          color: var(--accent-color);
+          font-size: 1.25rem;
+        }
+      }
+    }
+
+    .product-actions {
+      display: flex;
+      gap: 1rem;
+      margin-bottom: var(--spacing-xl);
+
+      .quantity-selector {
+        display: flex;
+        align-items: center;
+        border: 2px solid var(--gray-300);
+        border-radius: var(--radius-md);
+        overflow: hidden;
+
+        .qty-btn {
+          width: 48px;
+          height: 56px;
+          background: none;
+          border: none;
+          font-size: 1.5rem;
+          cursor: pointer;
+          transition: background-color var(--transition-fast);
+          font-weight: 700;
+
+          &:hover {
+            background-color: var(--gray-100);
+          }
+        }
+
+        .qty-value {
+          min-width: 60px;
+          text-align: center;
+          font-weight: 700;
+          font-size: 1.125rem;
+          border-left: 2px solid var(--gray-300);
+          border-right: 2px solid var(--gray-300);
+          display: flex;
+          align-items: center;
+          justify-content: center;
+          height: 56px;
+        }
+      }
+
+      .btn {
+        flex: 1;
+      }
+    }
+
+    .product-highlights {
+      display: flex;
+      flex-direction: column;
+      gap: 1rem;
+      padding-top: var(--spacing-lg);
+      border-top: 1px solid var(--gray-200);
+
+      .highlight {
+        display: flex;
+        align-items: center;
+        gap: 0.75rem;
+        font-size: 0.95rem;
+        color: var(--text-secondary);
+        font-weight: 500;
+
+        .icon {
+          font-size: 1.25rem;
+        }
+      }
+    }
+  }
+}
+
+@media (max-width: 968px) {
+  .hero {
+    .hero-content {
+      grid-template-columns: 1fr;
+      gap: 3rem;
+    }
+
+    .hero-image .product-image {
+      padding: 2rem;
+
+      .headphone-visual {
+        width: 220px;
+        height: 220px;
+      }
+    }
+  }
+}
+
+@media (max-width: 768px) {
+  .hero {
+    .hero-info .product-actions {
+      flex-direction: column;
+
+      .quantity-selector {
+        align-self: flex-start;
+      }
+
+      .btn {
+        width: 100%;
+      }
+    }
+  }
+}
+

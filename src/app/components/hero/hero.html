@@ -1,0 +1,76 @@
+<section class="hero" id="home">
+  <div class="container">
+    <div class="hero-content">
+      <div class="hero-image">
+        <span class="badge badge-new">NUEVO</span>
+        <div class="product-image">
+          <div class="image-placeholder">
+            <div class="headphone-visual">
+              <div class="headphone-band"></div>
+              <div class="headphone-ear left"></div>
+              <div class="headphone-ear right"></div>
+            </div>
+          </div>
+        </div>
+      </div>
+      
+      <div class="hero-info">
+        <div class="rating">
+          <span class="star">★</span>
+          <span class="star">★</span>
+          <span class="star">★</span>
+          <span class="star">★</span>
+          <span class="star">★</span>
+          <span class="rating-text">(4.9) • 2,847 reseñas</span>
+        </div>
+        
+        <h1>Premium Wireless Headphones</h1>
+        
+        <p class="hero-description">
+          Experimenta audio de alta fidelidad con cancelación activa de ruido. 
+          Diseño ergonómico premium con 40 horas de batería. 
+          Conectividad Bluetooth 5.0 para una experiencia inalámbrica superior.
+        </p>
+        
+        <div class="price-section">
+          <div class="price">
+            <span class="current-price">$3,499</span>
+            <span class="original-price">$4,999</span>
+            <span class="discount">-30%</span>
+          </div>
+          <p class="stock-info">
+            <span class="stock-badge">✓</span>
+            <span>En stock • Envío gratis</span>
+          </p>
+        </div>
+        
+        <div class="product-actions">
+          <div class="quantity-selector">
+            <button (click)="decreaseQuantity()" class="qty-btn">−</button>
+            <span class="qty-value">{{ quantity() }}</span>
+            <button (click)="increaseQuantity()" class="qty-btn">+</button>
+          </div>
+          <button class="btn btn-primary btn-large" (click)="addToCart()">
+            Agregar al carrito
+          </button>
+        </div>
+        
+        <div class="product-highlights">
+          <div class="highlight">
+            <span class="icon">🚚</span>
+            <span>Envío gratis en 24-48h</span>
+          </div>
+          <div class="highlight">
+            <span class="icon">↩️</span>
+            <span>Devolución gratuita 30 días</span>
+          </div>
+          <div class="highlight">
+            <span class="icon">🔒</span>
+            <span>Compra segura</span>
+          </div>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+

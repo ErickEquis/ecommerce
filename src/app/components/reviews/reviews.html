@@ -1,0 +1,41 @@
+<section class="reviews" id="reviews">
+  <div class="container">
+    <div class="section-header">
+      <span class="section-subtitle">RESEÑAS</span>
+      <h2>Lo que dicen nuestros clientes</h2>
+      <div class="overall-rating">
+        <div class="rating">
+          <span class="star">★</span>
+          <span class="star">★</span>
+          <span class="star">★</span>
+          <span class="star">★</span>
+          <span class="star">★</span>
+        </div>
+        <p><strong>4.9</strong> de 5 • Basado en 2,847 reseñas</p>
+      </div>
+    </div>
+    
+    <div class="reviews-grid">
+      @for (review of reviews; track review.name) {
+        <div class="review-card card">
+          <div class="review-header">
+            <div class="reviewer-avatar">{{ review.name.charAt(0) }}</div>
+            <div class="reviewer-info">
+              <strong>{{ review.name }}</strong>
+              @if (review.verified) {
+                <span class="verified-badge">✓ Compra verificada</span>
+              }
+            </div>
+          </div>
+          <div class="rating">
+            @for (star of [1,2,3,4,5]; track star) {
+              <span class="star">★</span>
+            }
+          </div>
+          <p class="review-text">{{ review.text }}</p>
+        </div>
+      }
+    </div>
+  </div>
+</section>
+

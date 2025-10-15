@@ -1,0 +1,16 @@
+<section class="guarantees">
+  <div class="container">
+    <div class="guarantees-grid">
+      @for (guarantee of guarantees; track guarantee.title) {
+        <div class="guarantee-item">
+          <div class="guarantee-icon">{{ guarantee.icon }}</div>
+          <div class="guarantee-info">
+            <h4>{{ guarantee.title }}</h4>
+            <p>{{ guarantee.desc }}</p>
+          </div>
+        </div>
+      }
+    </div>
+  </div>
+</section>
+
